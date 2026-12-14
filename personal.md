@@ -24,3 +24,26 @@ permalink: /personal
   <img src="/assets/images/personal/albums/blonde.jpg">
   <img src="/assets/images/personal/albums/bssm.jpg">
 </div>
+
+## <span class="section-heading">places</span>
+<p><strong>{{ site.data.travel.size }}</strong> countries visited.</p>
+
+<div id="travel-map" class="travel-map-container"></div>
+
+{% include travel-modal.html %}
+
+<script>
+  // Inject travel data from Jekyll
+  window.travelData = [
+    {% for country in site.data.travel %}
+    {
+      code: "{{ country.code }}",
+      name: "{{ country.name }}",
+      year: {{ country.year | default: "null" }},
+      photos: [{% for photo in country.photos %}"{{ photo }}"{% unless forloop.last %}, {% endunless %}{% endfor %}],
+      caption: "{{ country.caption | default: '' }}"
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ];
+</script>
+<script src="/assets/js/travel-map.js"></script>

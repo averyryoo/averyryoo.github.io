@@ -48,6 +48,11 @@ document.addEventListener('DOMContentLoaded', function() {
     return travelData.find(c => c.code === code);
   }
 
+  // Only countries with photos open the modal
+  function hasPhotos(country) {
+    return country && country.photos && country.photos.length > 0;
+  }
+
   // Update photo display
   function showPhoto(index) {
     if (!currentCountry || !currentCountry.photos) return;
@@ -145,13 +150,13 @@ document.addEventListener('DOMContentLoaded', function() {
       if (!country) return;
 
       const countryCode = country.getAttribute('data-id');
-      if (getCountryByCode(countryCode)) {
+      if (hasPhotos(getCountryByCode(countryCode))) {
         openModal(countryCode);
       }
     });
 
-    // Add cursor pointer to visited countries
-    travelData.forEach(country => {
+    // Add cursor pointer to countries with photos
+    travelData.filter(hasPhotos).forEach(country => {
       const el = svgContainer.querySelector(`[data-id="${country.code}"]`);
       if (el) {
         el.style.cursor = 'pointer';
