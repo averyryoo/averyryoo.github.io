@@ -2,7 +2,7 @@ name: Update Spotify Data
 
 on:
   schedule:
-    - cron: '*/30 * * * *'  # Every 30 minutes
+    - cron: '17 12 * * *'  # Once a day at 12:17 UTC (7:17 EST / 8:17 EDT)
   workflow_dispatch:  # Allow manual trigger
 
 jobs:
@@ -13,10 +13,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 

@@ -38,7 +38,12 @@ def get_access_token():
     )
 
     if response.status_code != 200:
-        print(f"Error getting access token: {response.status_code}")
+        print(f"Error getting access token: {response.status_code} {response.text}")
+        if "invalid_grant" in response.text:
+            # ::error:: shows up as an annotation on the run summary page
+            print("::error title=Spotify refresh token expired::Spotify refresh tokens expire "
+                  "6 months after authorization. Run scripts/get_spotify_refresh_token.py and "
+                  "update the SPOTIFY_REFRESH_TOKEN repository secret.")
         sys.exit(1)
 
     return response.json()["access_token"]
