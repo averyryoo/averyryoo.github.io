@@ -1,27 +1,27 @@
 now_playing:
-  album: Bon Iver, Bon Iver
-  album_art: https://i.scdn.co/image/ab67616d00001e024b6b1547455bbecb9f6bba64
-  artist: Bon Iver
+  album: Cheat Codes
+  album_art: https://i.scdn.co/image/ab67616d00001e02977af34911b47ddc618e0861
+  artist: Danger Mouse, Black Thought, Raekwon, Kid Sister
   is_playing: false
-  track: Towers
-  url: https://open.spotify.com/track/7CIKMtUUz31yX6MNX2nGbB
+  track: The Darkest Part - feat. Raekwon and Kid Sister
+  url: https://open.spotify.com/track/5xPrMm8E4Nh5aIOSG4khs6
 top_tracks:
-- artist: Daniel Caesar, Kali Uchis
-  track: Get You (feat. Kali Uchis)
-  url: https://open.spotify.com/track/2uP6t2J5MEwhr9rDkAAzwh
-- artist: Father John Misty
-  track: Ballad of the Dying Man
-  url: https://open.spotify.com/track/0IFIJrJhp4UlMde4OYCPxb
+- artist: The Fray
+  track: Over My Head (Cable Car)
+  url: https://open.spotify.com/track/1N62wozuHCvczCkY4QidpP
+- artist: Leessang, Jung In
+  track: I'll give it all to you (feat. Jung In)
+  url: https://open.spotify.com/track/4xtJmVZ9zH68nEO5HYZtJ4
+- artist: Taylor Swift
+  track: State Of Grace (Taylor's Version)
+  url: https://open.spotify.com/track/6lzc0Al0zfZOIFsFvBS1ki
+- artist: Bon Iver
+  track: Lump Sum
+  url: https://open.spotify.com/track/6MpKc6ceAd2fAMEpkLxkiF
+- artist: Cigarettes After Sex
+  track: Apocalypse
+  url: https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet
 - artist: Daniel Caesar
-  track: Let Me Go
-  url: https://open.spotify.com/track/3ym8ajVmKm6Fybgov3WBI5
-- artist: Freddie Gibbs, Madlib
-  track: Uno
-  url: https://open.spotify.com/track/272JOgS6zKLtqzdPEcrnA6
-- artist: Frank Ocean
-  track: White Ferrari
-  url: https://open.spotify.com/track/2LMkwUfqC6S6s6qDVlEuzV
-- artist: WHATMORE
-  track: emptyy
-  url: https://open.spotify.com/track/4L9CEZqT2AbzZqaxSK5mIW
-updated_at: 2026-09-01 15:03 UTC
+  track: Root of all Evil
+  url: https://open.spotify.com/track/2SeynaXh3RsTyun1DitBgd
+updated_at: 2026-12-14 16:35 UTC
