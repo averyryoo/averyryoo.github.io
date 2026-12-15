@@ -1,10 +1,10 @@
 now_playing:
-  album: Cheat Codes
-  album_art: https://i.scdn.co/image/ab67616d00001e02977af34911b47ddc618e0861
-  artist: Danger Mouse, Black Thought, Raekwon, Kid Sister
-  is_playing: false
-  track: The Darkest Part - feat. Raekwon and Kid Sister
-  url: https://open.spotify.com/track/5xPrMm8E4Nh5aIOSG4khs6
+  album: 김광석 3번째 노래모음
+  album_art: https://i.scdn.co/image/ab67616d00001e02c9584b591aa3420c4cfecc56
+  artist: Kim Kwang Seok
+  is_playing: true
+  track: 잊어야 한다는 마음으로
+  url: https://open.spotify.com/track/67Yg0uYQB14o3gQ3RLwD7x
 top_tracks:
 - artist: The Fray
   track: Over My Head (Cable Car)
@@ -24,4 +24,4 @@ top_tracks:
 - artist: Daniel Caesar
   track: Root of all Evil
   url: https://open.spotify.com/track/2SeynaXh3RsTyun1DitBgd
-updated_at: 2026-12-14 16:35 UTC
+updated_at: 2026-12-15 14:03 UTC
