@@ -3,8 +3,8 @@ now_playing:
   album_art: https://i.scdn.co/image/ab67616d00001e020b04da4f224b51ff86e0a481
   artist: Taylor Swift
   is_playing: false
-  track: Speak Now (Taylor's Version)
-  url: https://open.spotify.com/track/5xXqyjLicvEpch72qEryFT
+  track: Haunted (Taylor's Version)
+  url: https://open.spotify.com/track/4tMzIAFTFdqGBQLdfbPces
 top_tracks:
 - artist: The Fray
   track: Over My Head (Cable Car)
@@ -24,4 +24,4 @@ top_tracks:
 - artist: Bon Iver
   track: Lump Sum
   url: https://open.spotify.com/track/6MpKc6ceAd2fAMEpkLxkiF
-updated_at: 2026-12-17 00:15 UTC
+updated_at: 2026-12-17 22:12 UTC
