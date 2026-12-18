@@ -1,10 +1,10 @@
 now_playing:
-  album: Speak Now (Taylor's Version)
-  album_art: https://i.scdn.co/image/ab67616d00001e020b04da4f224b51ff86e0a481
-  artist: Taylor Swift
+  album: you seem pretty sad for a girl so in love
+  album_art: https://i.scdn.co/image/ab67616d00001e025cf234eeb7a2edf44bf64a46
+  artist: Olivia Rodrigo
   is_playing: false
-  track: Haunted (Taylor's Version)
-  url: https://open.spotify.com/track/4tMzIAFTFdqGBQLdfbPces
+  track: the cure
+  url: https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H
 top_tracks:
 - artist: The Fray
   track: Over My Head (Cable Car)
@@ -18,10 +18,10 @@ top_tracks:
 - artist: Taylor Swift
   track: willow
   url: https://open.spotify.com/track/3Uo7WG0vmLQ07WB4BDwy7D
+- artist: Taylor Swift
+  track: Haunted (Taylor's Version)
+  url: https://open.spotify.com/track/4tMzIAFTFdqGBQLdfbPces
 - artist: Leessang, Jung In
   track: I'll give it all to you (feat. Jung In)
   url: https://open.spotify.com/track/4xtJmVZ9zH68nEO5HYZtJ4
-- artist: Bon Iver
-  track: Lump Sum
-  url: https://open.spotify.com/track/6MpKc6ceAd2fAMEpkLxkiF
-updated_at: 2026-12-17 22:12 UTC
+updated_at: 2026-12-18 22:07 UTC
