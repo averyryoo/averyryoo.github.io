@@ -1,10 +1,10 @@
 now_playing:
-  album: SOUR
-  album_art: https://i.scdn.co/image/ab67616d00001e02a91c10fe9472d9bd89802e5a
-  artist: Olivia Rodrigo
+  album: eye/spy/skinwalker
+  album_art: https://i.scdn.co/image/ab67616d00001e02de7f63aa10d8a915a55a5d8c
+  artist: Junior Mesa
   is_playing: false
-  track: happier
-  url: https://open.spotify.com/track/2tGvwE8GcFKwNdAXMnlbfl
+  track: ur over reactin
+  url: https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7
 top_tracks:
 - artist: The Fray
   track: Over My Head (Cable Car)
@@ -16,12 +16,12 @@ top_tracks:
   track: Da Art of Storytellin' (Pt. 2)
   url: https://open.spotify.com/track/2vjgepbkQg5jH8ujrKEOin
 - artist: Taylor Swift
-  track: willow
-  url: https://open.spotify.com/track/3Uo7WG0vmLQ07WB4BDwy7D
-- artist: Taylor Swift
   track: Haunted (Taylor's Version)
   url: https://open.spotify.com/track/4tMzIAFTFdqGBQLdfbPces
-- artist: sombr
-  track: back to friends
-  url: https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe
-updated_at: 2026-12-24 23:02 UTC
+- artist: Outkast
+  track: D.E.E.P.
+  url: https://open.spotify.com/track/0bZX6Nd5yHTFJnaJMq4iiU
+- artist: Stark Sands
+  track: Soul of a Man
+  url: https://open.spotify.com/track/1aceQjRY92RCxd46WxylcX
+updated_at: 2026-12-25 23:01 UTC
