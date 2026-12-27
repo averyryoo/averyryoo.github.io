@@ -1,10 +1,10 @@
 now_playing:
-  album: eye/spy/skinwalker
-  album_art: https://i.scdn.co/image/ab67616d00001e02de7f63aa10d8a915a55a5d8c
-  artist: Junior Mesa
+  album: The Velvet Underground & Nico 45th Anniversary
+  album_art: https://i.scdn.co/image/ab67616d00001e0298260c528e6eec9dd431c1d7
+  artist: The Velvet Underground, Nico
   is_playing: false
-  track: ur over reactin
-  url: https://open.spotify.com/track/4ek3kk6eERnuzWiEeGvAF7
+  track: Sunday Morning
+  url: https://open.spotify.com/track/11607FzqoipskTsXrwEHnJ
 top_tracks:
 - artist: The Fray
   track: Over My Head (Cable Car)
@@ -24,4 +24,4 @@ top_tracks:
 - artist: Stark Sands
   track: Soul of a Man
   url: https://open.spotify.com/track/1aceQjRY92RCxd46WxylcX
-updated_at: 2026-12-26 21:58 UTC
+updated_at: 2026-12-27 22:24 UTC
