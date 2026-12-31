@@ -1,27 +1,27 @@
 now_playing:
-  album: The Velvet Underground & Nico 45th Anniversary
-  album_art: https://i.scdn.co/image/ab67616d00001e0298260c528e6eec9dd431c1d7
-  artist: The Velvet Underground, Nico
+  album: Closely Far Away
+  album_art: https://i.scdn.co/image/ab67616d00001e02635b5015491921fc42068e79
+  artist: Car, the garden
   is_playing: false
-  track: Sunday Morning
-  url: https://open.spotify.com/track/11607FzqoipskTsXrwEHnJ
+  track: Closely Far Away
+  url: https://open.spotify.com/track/3aqxTHWYsY9TubFrGFkrVT
 top_tracks:
-- artist: The Fray
-  track: Over My Head (Cable Car)
-  url: https://open.spotify.com/track/1N62wozuHCvczCkY4QidpP
 - artist: Taylor Swift
   track: State Of Grace (Taylor's Version)
   url: https://open.spotify.com/track/6lzc0Al0zfZOIFsFvBS1ki
-- artist: Outkast
-  track: Da Art of Storytellin' (Pt. 2)
-  url: https://open.spotify.com/track/2vjgepbkQg5jH8ujrKEOin
 - artist: Taylor Swift
   track: Haunted (Taylor's Version)
   url: https://open.spotify.com/track/4tMzIAFTFdqGBQLdfbPces
-- artist: Outkast
-  track: D.E.E.P.
-  url: https://open.spotify.com/track/0bZX6Nd5yHTFJnaJMq4iiU
+- artist: The Fray
+  track: Over My Head (Cable Car)
+  url: https://open.spotify.com/track/1N62wozuHCvczCkY4QidpP
 - artist: Stark Sands
   track: Soul of a Man
   url: https://open.spotify.com/track/1aceQjRY92RCxd46WxylcX
-updated_at: 2026-12-30 23:42 UTC
+- artist: TWICE
+  track: The Feels
+  url: https://open.spotify.com/track/1qE8DOtw7zdXHMgZm20eLM
+- artist: Franz Ferdinand
+  track: Take Me Out
+  url: https://open.spotify.com/track/20I8RduZC2PWMWTDCZuuAN
+updated_at: 2026-12-31 23:40 UTC
